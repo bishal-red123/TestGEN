@@ -1,0 +1,53 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+.env/
+.venv/
+
+# Ignore environment files
+.env
+*.env
+
+# Ignore model files
+*.pkl
+*.h5
+*.pt
+*.joblib
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore dataset files
+*.csv
+*.xlsx
+*.xls
+
+# Ignore images
+*.jpg
+*.jpeg
+*.png
+
+# Ignore local config and logs
+*.log
+*.config
+*.ini
+
+# Ignore export files
+hadoop_export/*.csv
+api_analysis/*.csv
+
+# Ignore temp folders
+tmp/
+temp/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db

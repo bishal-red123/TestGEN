@@ -1,0 +1,221 @@
+Test ID: TC -1
+Status: FAIL
+STDOUT:
+Test Failed: 'School Photos' not found in 'https://www.google.com/search?q=School+Photos&sca_esv=db6ebf9c27b16f02&source=hp&ei=N7nLaPvJLpvT2roPkvOswAs&iflsig=AOw8s4IAAAAAaMvHR4CeMz4d1yvfVTauY12dv_vW5Dt8&ved=0ahUKEwi7wcyX6eGPAxWbqVYBHZI5C7gQ4dUDCBA&uact=5&oq=School+Photos&gs_lp=Egdnd3Mtd2l6Ig1TY2hvb2wgUGhvdG9zSFhQAFgocAB4AJABAJgBAKABAKoBALgBA8gBAPgBAZgCAKACAJgDAJIHAKAHALIHALgHAMIHAMgHAA&sclient=gws-wiz&sei=ObnLaMffHq7H4-EPpKPi8Q4'
+
+STDERR:
+F
+======================================================================
+FAIL: test_google_search (__main__.GoogleSearchTest.test_google_search)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\TestGen V1\generated_tests\test_TC -1.py", line 33, in test_google_search
+    self.assertIn("School Photos", self.driver.title)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'School Photos' not found in 'https://www.google.com/search?q=School+Photos&sca_esv=db6ebf9c27b16f02&source=hp&ei=N7nLaPvJLpvT2roPkvOswAs&iflsig=AOw8s4IAAAAAaMvHR4CeMz4d1yvfVTauY12dv_vW5Dt8&ved=0ahUKEwi7wcyX6eGPAxWbqVYBHZI5C7gQ4dUDCBA&uact=5&oq=School+Photos&gs_lp=Egdnd3Mtd2l6Ig1TY2hvb2wgUGhvdG9zSFhQAFgocAB4AJABAJgBAKABAKoBALgBA8gBAPgBAZgCAKACAJgDAJIHAKAHALIHALgHAMIHAMgHAA&sclient=gws-wiz&sei=ObnLaMffHq7H4-EPpKPi8Q4'
+
+----------------------------------------------------------------------
+Ran 1 test in 8.352s
+
+FAILED (failures=1)
+
+========================================
+Test ID: TC-2
+Status: FAIL
+STDOUT:
+
+STDERR:
+E
+======================================================================
+ERROR: test_login_with_wrong_email (__main__.GmailLoginTest.test_login_with_wrong_email)
+TC-2: Login with wrong email and verify error message.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\driver_finder.py", line 64, in _binary_paths
+    raise ValueError(f"The path is not a valid file: {path}")
+ValueError: The path is not a valid file: /usr/bin/chromedriver
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\TestGen V1\generated_tests\test_TC-2.py", line 26, in setUp
+    self.driver = webdriver.Chrome(service=chrome_service, options=chrome_options)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 47, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 53, in __init__
+    if finder.get_browser_path():
+       ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\driver_finder.py", line 47, in get_browser_path
+    return self._binary_paths()["browser_path"]
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\driver_finder.py", line 78, in _binary_paths
+    raise NoSuchDriverException(msg) from err
+selenium.common.exceptions.NoSuchDriverException: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (errors=1)
+
+========================================
+Test ID: TC-3
+Status: FAIL
+STDOUT:
+Test Failed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae7a30f5+79493]
+	GetHandleVerifier [0x0x7ff7ae7a3150+79584]
+	(No symbol) [0x0x7ff7ae5201ba]
+	(No symbol) [0x0x7ff7ae578067]
+	(No symbol) [0x0x7ff7ae57832c]
+	(No symbol) [0x0x7ff7ae5cbe27]
+	(No symbol) [0x0x7ff7ae5a074f]
+	(No symbol) [0x0x7ff7ae5c8b8b]
+	(No symbol) [0x0x7ff7ae5a04e3]
+	(No symbol) [0x0x7ff7ae568e92]
+	(No symbol) [0x0x7ff7ae569c63]
+	GetHandleVerifier [0x0x7ff7aea60dbd+2954061]
+	GetHandleVerifier [0x0x7ff7aea5b02a+2930106]
+	GetHandleVerifier [0x0x7ff7aea7b357+3061991]
+	GetHandleVerifier [0x0x7ff7ae7bd60e+187294]
+	GetHandleVerifier [0x0x7ff7ae7c557f+219919]
+	GetHandleVerifier [0x0x7ff7ae7ac294+116772]
+	GetHandleVerifier [0x0x7ff7ae7ac449+117209]
+	GetHandleVerifier [0x0x7ff7ae792618+11176]
+	BaseThreadInitThunk [0x0x7fff6275e8d7+23]
+	RtlUserThreadStart [0x0x7fff63628d9c+44]
+
+Screenshot saved to: reports/screenshots\test_TC-3.png
+
+STDERR:
+F
+======================================================================
+FAIL: test_gmail_login (__main__.GmailLoginTest.test_gmail_login)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\TestGen V1\generated_tests\test_TC-3.py", line 41, in test_gmail_login
+    password_field = WebDriverWait(self.driver, 10).until(
+        EC.presence_of_element_located((By.NAME, "Passwd"))
+    )
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae7a30f5+79493]
+	GetHandleVerifier [0x0x7ff7ae7a3150+79584]
+	(No symbol) [0x0x7ff7ae5201ba]
+	(No symbol) [0x0x7ff7ae578067]
+	(No symbol) [0x0x7ff7ae57832c]
+	(No symbol) [0x0x7ff7ae5cbe27]
+	(No symbol) [0x0x7ff7ae5a074f]
+	(No symbol) [0x0x7ff7ae5c8b8b]
+	(No symbol) [0x0x7ff7ae5a04e3]
+	(No symbol) [0x0x7ff7ae568e92]
+	(No symbol) [0x0x7ff7ae569c63]
+	GetHandleVerifier [0x0x7ff7aea60dbd+2954061]
+	GetHandleVerifier [0x0x7ff7aea5b02a+2930106]
+	GetHandleVerifier [0x0x7ff7aea7b357+3061991]
+	GetHandleVerifier [0x0x7ff7ae7bd60e+187294]
+	GetHandleVerifier [0x0x7ff7ae7c557f+219919]
+	GetHandleVerifier [0x0x7ff7ae7ac294+116772]
+	GetHandleVerifier [0x0x7ff7ae7ac449+117209]
+	GetHandleVerifier [0x0x7ff7ae792618+11176]
+	BaseThreadInitThunk [0x0x7fff6275e8d7+23]
+	RtlUserThreadStart [0x0x7fff63628d9c+44]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\TestGen V1\generated_tests\test_TC-3.py", line 64, in test_gmail_login
+    self.fail(f"Test Failed: {e}")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Test Failed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae7a30f5+79493]
+	GetHandleVerifier [0x0x7ff7ae7a3150+79584]
+	(No symbol) [0x0x7ff7ae5201ba]
+	(No symbol) [0x0x7ff7ae578067]
+	(No symbol) [0x0x7ff7ae57832c]
+	(No symbol) [0x0x7ff7ae5cbe27]
+	(No symbol) [0x0x7ff7ae5a074f]
+	(No symbol) [0x0x7ff7ae5c8b8b]
+	(No symbol) [0x0x7ff7ae5a04e3]
+	(No symbol) [0x0x7ff7ae568e92]
+	(No symbol) [0x0x7ff7ae569c63]
+	GetHandleVerifier [0x0x7ff7aea60dbd+2954061]
+	GetHandleVerifier [0x0x7ff7aea5b02a+2930106]
+	GetHandleVerifier [0x0x7ff7aea7b357+3061991]
+	GetHandleVerifier [0x0x7ff7ae7bd60e+187294]
+	GetHandleVerifier [0x0x7ff7ae7c557f+219919]
+	GetHandleVerifier [0x0x7ff7ae7ac294+116772]
+	GetHandleVerifier [0x0x7ff7ae7ac449+117209]
+	GetHandleVerifier [0x0x7ff7ae792618+11176]
+	BaseThreadInitThunk [0x0x7fff6275e8d7+23]
+	RtlUserThreadStart [0x0x7fff63628d9c+44]
+
+
+----------------------------------------------------------------------
+Ran 1 test in 17.952s
+
+FAILED (failures=1)
+
+========================================
+Test ID: TC-4
+Status: FAIL
+STDOUT:
+
+STDERR:
+E
+======================================================================
+ERROR: test_login_wrong_password (__main__.GmailLoginTest.test_login_wrong_password)
+Test case to login with a valid email and invalid password.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\driver_finder.py", line 64, in _binary_paths
+    raise ValueError(f"The path is not a valid file: {path}")
+ValueError: The path is not a valid file: /usr/bin/chromedriver
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\TestGen V1\generated_tests\test_TC-4.py", line 20, in setUp
+    self.driver = webdriver.Chrome(service=service, options=chrome_options)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 47, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 53, in __init__
+    if finder.get_browser_path():
+       ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\driver_finder.py", line 47, in get_browser_path
+    return self._binary_paths()["browser_path"]
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Bishal\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\driver_finder.py", line 78, in _binary_paths
+    raise NoSuchDriverException(msg) from err
+selenium.common.exceptions.NoSuchDriverException: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+FAILED (errors=1)
+
+========================================

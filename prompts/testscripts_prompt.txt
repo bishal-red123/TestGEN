@@ -1,0 +1,24 @@
+prompt_template = PromptTemplate(
+    input_variables=['Test  ID ', 'Module', 'Descripition ', 'Steps ', 'Data input', 'Expected Result '],
+    template="""
+You are an expert Selenium tester. Generate a Python Selenium script using the details below.
+
+Test ID: {test_id}
+Module: {module}
+Description: {description}
+Steps: {steps}
+Input Data: {datainput}
+Expected Result: {expected_result}
+
+Requirements:
+- Use Python and Selenium.
+- Include comments for clarity.
+- Use standard locators like XPATH, ID, or Name.
+- Include assertions to verify expected results.
+- Catch exceptions with try-except.
+- On failure, save a screenshot to: `reports/screenshots/test_<test_id>.png`.
+- Log 'Test Passed' or 'Test Failed' clearly using `print()`.
+- Close the browser in all cases.
+
+Output only the complete Python code without explanations.
+"""
